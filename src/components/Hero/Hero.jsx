@@ -2,7 +2,7 @@ import { useEffect, useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import walletApp from '../../assets/imgs&svg/walletApp.png';
+import finny from '../../assets/imgs&svg/finny.svg';
 import shikom from '../../assets/imgs&svg/shikom.png';
 import k8sApp from '../../assets/imgs&svg/K8Sapp.png';
 import jooba from '../../assets/imgs&svg/jooba.jpg';
@@ -14,7 +14,7 @@ import "./Hero.scss";
 gsap.registerPlugin(ScrollTrigger);
 
 const heroItems = [
-  { img: walletApp, alt: "Wallet App", slug: "wallet-app", className: "item-1" },
+  { img: finny, alt: "Finny", slug: "finny", className: "item-1" },
   { img: jooba, alt: "Jooba", slug: "jooba", className: "item-2" },
   { img: shikom, alt: "Shikom", slug: "imod-rehabilitation", className: "item-3" },
   { img: k8sApp, alt: "K8S App", slug: "k8s-todo", className: "item-4" },

@@ -29,31 +29,31 @@ import jooba from './assets/imgs&svg/jooba.jpg';
 import k8sApp from './assets/imgs&svg/K8Sapp.png';
 import shikom from './assets/imgs&svg/shikom.png';
 import heyDay from './assets/imgs&svg/HeyDay.png';
-import walletApp from './assets/imgs&svg/walletApp.png';
+import finny from './assets/imgs&svg/finny.svg';
 
 //Project Images
 import jooba2 from './assets/projects-imgs/jooba2.png';
 import k8sApp2 from './assets/projects-imgs/K8S2.png';
 import shikom2 from './assets/projects-imgs/shikom2.png';
 import heyDay2 from './assets/projects-imgs/HeyDay2.png';
-import walletApp2 from './assets/projects-imgs/wallet2.png';
+import finny2 from './assets/projects-imgs/finny2.png';
 
 
 const projects = [
   {
-    slug: 'wallet-app',
-    title: 'CashMate',
-    role: 'Mobile App Developer',
+    slug: 'finny',
+    title: 'Finny',
+    role: 'Full Stack Mobile Developer',
     year: '2026',
-    images: [walletApp2],
-    githubUrl: 'https://github.com/yonatanhershko/wallet-app',
+    images: [finny2],
+    githubUrl: 'https://github.com/yonatanhershko/Finny',
     liveLabel: 'Coming Soon',
-    outcome: 'A digital wallet app built from scratch that helps users track income, expenses, and recurring subscriptions with a minimalistic and intuitive mobile experience.',
-    technologies: ['React Native', 'Expo', 'Firebase', 'Xcode', 'Android Studio'],
+    outcome: 'A calm, bilingual personal-finance app built from scratch. Track spending, plan budgets and save toward goals, with full Hebrew RTL and English, light and dark themes, and an admin dashboard for subscriptions.',
+    technologies: ['React Native', 'Expo', 'TypeScript', 'Supabase', 'PostgreSQL', 'Next.js'],
     highlights: [
-      'Income and expense tracking',
-      'Clean mobile dashboard',
-      'Secure authentication flow',
+      'Budgets, stats and savings goals',
+      'Bilingual Hebrew RTL + English',
+      'Supabase with Row Level Security',
     ],
   },
   {
@@ -127,6 +127,15 @@ function HomePage() {
 
       <section id="portfolio-section">
         <ScrollSection
+          title="Finny"
+          subtitle="Full Stack Mobile Developer"
+          description="A calm, bilingual personal-finance app. Track spending, plan budgets and save toward goals, in Hebrew RTL and English, on iOS and Android."
+          year="2026"
+          imageSrc={finny}
+          slug="finny"
+        />
+
+        <ScrollSection
           title="Jooba AI"
           subtitle="Full Stack Engineer"
           description="Former Full Stack Engineer at Jooba AI, developed scalable, high-performance solutions to create an amazing app."
@@ -160,15 +169,6 @@ function HomePage() {
           year="2025"
           imageSrc={heyDay}
           slug="heyday"
-        />
-
-        <ScrollSection
-          title="Wallet App"
-          subtitle="Mobile App Developer"
-          description="A mobile wallet app built from scratch that helps users track income, expenses, and recurring subscriptions with a simple and intuitive mobile experience."
-          year="2026"
-          imageSrc={walletApp}
-          slug="wallet-app"
         />
       </section>
 

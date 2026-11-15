@@ -13,13 +13,17 @@ export default function Contact({ id }) {
     const contactRef = useRef(null);
     const contentRef = useRef(null);
     const [lines, setLines] = useState([]);
+    // Mobile address bar show/hide fires resize while scrolling; never replay once played
+    const hasPlayedRef = useRef(false);
 
     useEffect(() => {
         const calculateLines = () => {
             if (!contactRef.current) return;
             const height = contactRef.current.offsetHeight;
             const lineCount = Math.ceil(height / 30);
-            setLines(new Array(lineCount).fill(0));
+            setLines((prev) =>
+                prev.length === lineCount ? prev : new Array(lineCount).fill(0)
+            );
         };
 
         // Delay calculation slightly to ensure layout is ready or use ResizeObserver
@@ -36,11 +40,20 @@ export default function Contact({ id }) {
         if (lines.length === 0) return;
 
         const ctx = gsap.context(() => {
+            if (hasPlayedRef.current) {
+                gsap.set(".bg-line", { scaleX: 1 });
+                gsap.set(contentRef.current, { opacity: 1, y: 0 });
+                return;
+            }
+
             const tl = gsap.timeline({
                 scrollTrigger: {
                     trigger: contactRef.current,
                     start: "top 80%", // Start when top of section hits 80% of viewport
                     once: true,
+                    onEnter: () => {
+                        hasPlayedRef.current = true;
+                    },
                 },
             });
 
