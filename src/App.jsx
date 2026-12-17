@@ -46,10 +46,10 @@ const projects = [
     role: 'Full Stack Mobile Developer',
     year: '2026',
     images: [finny2],
-    liveUrl: '', // TODO: website URL
+    liveUrl: 'https://yonatanhershko.github.io/KaspiloSite/',
     liveUrlLabel: 'Web',
-    appStoreUrl: '', // TODO: App Store URL
-    playStoreUrl: '', // TODO: Google Play URL
+    appStoreUrl: 'https://apps.apple.com/us/app/kaspilo-budget-expenses/id6837977498',
+    playStoreUrl: 'https://play.google.com/store/apps/details?id=com.kaspilo.app',
     outcome: 'A calm, multilingual personal-finance app built from scratch. Track spending, plan budgets and save toward goals, in Hebrew (full RTL), English and Spanish, with light and dark themes, guided onboarding, smart push notifications and an admin dashboard for users and subscriptions.',
     technologies: ['React Native', 'Expo', 'TypeScript', 'Supabase', 'PostgreSQL', 'Next.js', 'Firebase Cloud Messaging (FCM)'],
     highlights: [
