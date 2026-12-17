@@ -41,19 +41,24 @@ import finny2 from './assets/projects-imgs/finny2.png';
 
 const projects = [
   {
-    slug: 'finny',
-    title: 'Finny',
+    slug: 'kaspilo',
+    title: 'Kaspilo',
     role: 'Full Stack Mobile Developer',
     year: '2026',
     images: [finny2],
-    githubUrl: 'https://github.com/yonatanhershko/Finny',
-    liveLabel: 'Coming Soon',
-    outcome: 'A calm, bilingual personal-finance app built from scratch. Track spending, plan budgets and save toward goals, with full Hebrew RTL and English, light and dark themes, and an admin dashboard for subscriptions.',
-    technologies: ['React Native', 'Expo', 'TypeScript', 'Supabase', 'PostgreSQL', 'Next.js'],
+    liveUrl: '', // TODO: website URL
+    liveUrlLabel: 'Web',
+    appStoreUrl: '', // TODO: App Store URL
+    playStoreUrl: '', // TODO: Google Play URL
+    outcome: 'A calm, multilingual personal-finance app built from scratch. Track spending, plan budgets and save toward goals, in Hebrew (full RTL), English and Spanish, with light and dark themes, guided onboarding, smart push notifications and an admin dashboard for users and subscriptions.',
+    technologies: ['React Native', 'Expo', 'TypeScript', 'Supabase', 'PostgreSQL', 'Next.js', 'Firebase Cloud Messaging (FCM)'],
     highlights: [
       'Budgets, stats and savings goals',
-      'Bilingual Hebrew RTL + English',
+      'Multilingual: Hebrew (RTL), English and Spanish',
       'Supabase with Row Level Security',
+      'Admin dashboard for users and subscriptions',
+      'Smart push notification system',
+      'Guided onboarding flow',
     ],
   },
   {
@@ -127,12 +132,12 @@ function HomePage() {
 
       <section id="portfolio-section">
         <ScrollSection
-          title="Finny"
-          subtitle="Full Stack Mobile Developer"
-          description="A calm, bilingual personal-finance app. Track spending, plan budgets and save toward goals, in Hebrew RTL and English, on iOS and Android."
+          title="Kaspilo"
+          subtitle="Full Stack Mobile App"
+          description="A calm, multilingual personal-finance app. Track spending, plan budgets and save toward goals, in Hebrew, English and Spanish, on iOS and Android."
           year="2026"
           imageSrc={finny}
-          slug="finny"
+          slug="kaspilo"
         />
 
         <ScrollSection

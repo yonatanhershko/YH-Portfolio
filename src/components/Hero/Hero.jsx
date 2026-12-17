@@ -14,7 +14,7 @@ import "./Hero.scss";
 gsap.registerPlugin(ScrollTrigger);
 
 const heroItems = [
-  { img: finny, alt: "Finny", slug: "finny", className: "item-1" },
+  { img: finny, alt: "Kaspilo", slug: "kaspilo", className: "item-1" },
   { img: jooba, alt: "Jooba", slug: "jooba", className: "item-2" },
   { img: shikom, alt: "Shikom", slug: "imod-rehabilitation", className: "item-3" },
   { img: k8sApp, alt: "K8S App", slug: "k8s-todo", className: "item-4" },

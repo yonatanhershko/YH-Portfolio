@@ -1,0 +1,16 @@
+# Yonatan Hershko
+
+> Full stack and mobile software developer. Builds web and mobile products with React, React Native (Expo), Next.js, TypeScript, Node.js and Supabase, for startups, government platforms and personal projects.
+
+## Projects
+
+- [Kaspilo](https://yonatanhershko.vercel.app/project/kaspilo): Multilingual (Hebrew RTL, English and Spanish) personal-finance app for iOS, Android and web. Budgets, stats and savings goals, guided onboarding, smart push notifications and an admin dashboard. React Native, Expo, TypeScript, Supabase, PostgreSQL, Next.js, Firebase Cloud Messaging. 2026.
+- [Jooba AI](https://yonatanhershko.vercel.app/project/jooba): Cross-platform marketplace (iOS, Android, Web) where teenagers run digital stores and learn financial literacy. React Native, Python, GCP, SQL, Firebase. 2024.
+- [IMOD Rehabilitation](https://yonatanhershko.vercel.app/project/imod-rehabilitation): Governmental platform serving Israel's veterans and their families. Next.js, TypeScript, Styled-Components, Umbraco Headless. 2026.
+- [K8s Todo List](https://yonatanhershko.vercel.app/project/k8s-todo): Cloud-native app with Docker, Kubernetes, Nginx and Fly.io. 2025.
+- [HeyDay](https://yonatanhershko.vercel.app/project/heyday): Mobile wellness app with daily check-ins, streaks and AI insights. React Native, Expo, Firebase. 2025.
+
+## Links
+
+- [GitHub](https://github.com/yonatanhershko)
+- [LinkedIn](https://www.linkedin.com/in/yonatan-hershko-022718255/)

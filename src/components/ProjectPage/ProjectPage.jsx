@@ -25,6 +25,65 @@ const ProjectPage = ({ projects }) => {
         storyCardsRef.current = [];
     }, [slug]);
 
+    // Per-project SEO: title, description, canonical, Open Graph, JSON-LD
+    useEffect(() => {
+        if (!project) return;
+        const SITE = 'https://yonatanhershko.vercel.app';
+        const url = `${SITE}/project/${project.slug}`;
+        const title = `${project.title} · ${project.role} · Yonatan Hershko`;
+        const description = project.outcome;
+
+        const setMeta = (attr, key, value) => {
+            let el = document.head.querySelector(`meta[${attr}="${key}"]`);
+            if (!el) {
+                el = document.createElement('meta');
+                el.setAttribute(attr, key);
+                document.head.appendChild(el);
+            }
+            const prev = el.getAttribute('content');
+            el.setAttribute('content', value);
+            return () => (prev === null ? el.remove() : el.setAttribute('content', prev));
+        };
+
+        const prevTitle = document.title;
+        document.title = title;
+        const canonical = document.head.querySelector('link[rel="canonical"]');
+        const prevCanonical = canonical?.getAttribute('href');
+        canonical?.setAttribute('href', url);
+
+        const restores = [
+            setMeta('name', 'description', description),
+            setMeta('property', 'og:title', title),
+            setMeta('property', 'og:description', description),
+            setMeta('property', 'og:url', url),
+            setMeta('property', 'og:type', 'article'),
+            setMeta('name', 'twitter:title', title),
+            setMeta('name', 'twitter:description', description),
+        ];
+
+        const ld = document.createElement('script');
+        ld.type = 'application/ld+json';
+        ld.textContent = JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'CreativeWork',
+            name: project.title,
+            description,
+            url,
+            dateCreated: project.year,
+            keywords: project.technologies?.join(', '),
+            creator: { '@type': 'Person', name: 'Yonatan Hershko', url: SITE },
+            sameAs: [project.liveUrl, project.appStoreUrl, project.playStoreUrl, project.githubUrl].filter(Boolean),
+        });
+        document.head.appendChild(ld);
+
+        return () => {
+            document.title = prevTitle;
+            if (canonical && prevCanonical) canonical.setAttribute('href', prevCanonical);
+            restores.forEach(r => r());
+            ld.remove();
+        };
+    }, [project]);
+
     useEffect(() => {
         if (!project) return;
 
@@ -128,7 +187,7 @@ const ProjectPage = ({ projects }) => {
                     <span className="meta-divider">·</span>
                     <span className="meta-label">{project.year}</span>
                 </div>
-                {(project.githubUrl || project.liveUrl || project.liveLabel) && (
+                {(project.githubUrl || project.liveUrl || project.liveLabel || project.appStoreUrl != null || project.playStoreUrl != null) && (
                     <div className="project-links">
                         {project.githubUrl && (
                             <a
@@ -140,14 +199,34 @@ const ProjectPage = ({ projects }) => {
                                 View Code
                             </a>
                         )}
-                        {project.liveUrl && (
+                        {project.liveUrl != null && (
                             <a
-                                href={project.liveUrl}
+                                href={project.liveUrl || undefined}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="project-link live-link"
                             >
-                                Live App
+                                {project.liveUrlLabel || 'Live App'}
+                            </a>
+                        )}
+                        {project.appStoreUrl != null && (
+                            <a
+                                href={project.appStoreUrl || undefined}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="project-link github-link"
+                            >
+                                iOS
+                            </a>
+                        )}
+                        {project.playStoreUrl != null && (
+                            <a
+                                href={project.playStoreUrl || undefined}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="project-link github-link"
+                            >
+                                Android
                             </a>
                         )}
                         {project.liveLabel && !project.liveUrl && (

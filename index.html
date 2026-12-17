@@ -2,12 +2,81 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/logo.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Yonatan Hershko · portfolio</title>
+    <title>Yonatan Hershko · Software Developer Portfolio</title>
+    <meta name="description" content="Yonatan Hershko is a full stack and mobile software developer building web and mobile apps with React, React Native, Next.js, TypeScript and Supabase. Projects include Kaspilo, Jooba AI and the IMOD Rehabilitation platform." />
+    <meta name="author" content="Yonatan Hershko" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#F4F1DE" />
+    <link rel="canonical" href="https://yonatanhershko.vercel.app/" />
+
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Yonatan Hershko" />
+    <meta property="og:title" content="Yonatan Hershko · Software Developer Portfolio" />
+    <meta property="og:description" content="Full stack and mobile developer building web and mobile products with React, React Native, Next.js and Supabase." />
+    <meta property="og:url" content="https://yonatanhershko.vercel.app/" />
+    <meta property="og:image" content="https://yonatanhershko.vercel.app/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Kaspilo personal-finance app screens" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Yonatan Hershko · Software Developer Portfolio" />
+    <meta name="twitter:description" content="Full stack and mobile developer building web and mobile products with React, React Native, Next.js and Supabase." />
+    <meta name="twitter:image" content="https://yonatanhershko.vercel.app/og-image.jpg" />
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://yonatanhershko.vercel.app/#person",
+            "name": "Yonatan Hershko",
+            "jobTitle": "Software Developer",
+            "description": "Full stack and mobile software developer building web and mobile applications for startups, government platforms and personal products.",
+            "url": "https://yonatanhershko.vercel.app/",
+            "image": "https://yonatanhershko.vercel.app/logo.png",
+            "sameAs": [
+              "https://github.com/yonatanhershko",
+              "https://www.linkedin.com/in/yonatan-hershko-022718255/"
+            ],
+            "knowsAbout": ["React", "React Native", "Expo", "Next.js", "TypeScript", "Node.js", "Supabase", "PostgreSQL", "Docker", "Kubernetes", "GSAP", "Mobile development", "Web development"]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://yonatanhershko.vercel.app/#website",
+            "name": "Yonatan Hershko · Portfolio",
+            "url": "https://yonatanhershko.vercel.app/",
+            "inLanguage": "en",
+            "author": { "@id": "https://yonatanhershko.vercel.app/#person" }
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <h1>Yonatan Hershko · Software Developer</h1>
+      <p>Full stack and mobile developer building web and mobile apps with React, React Native, Next.js, TypeScript and Supabase.</p>
+      <ul>
+        <li><a href="/project/kaspilo">Kaspilo</a> · multilingual personal-finance app (Hebrew, English, Spanish · React Native, Expo, Supabase)</li>
+        <li><a href="/project/jooba">Jooba AI</a> · cross-platform marketplace for teens (React Native, Python, GCP)</li>
+        <li><a href="/project/imod-rehabilitation">IMOD Rehabilitation</a> · governmental platform (Next.js, TypeScript)</li>
+        <li><a href="/project/k8s-todo">K8s Todo List</a> · cloud-native app (Docker, Kubernetes, Fly.io)</li>
+        <li><a href="/project/heyday">HeyDay</a> · mobile wellness app (React Native, Firebase)</li>
+      </ul>
+      <p><a href="https://github.com/yonatanhershko">GitHub</a> · <a href="https://www.linkedin.com/in/yonatan-hershko-022718255/">LinkedIn</a></p>
+    </noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
