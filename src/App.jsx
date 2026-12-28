@@ -46,7 +46,7 @@ const projects = [
     role: 'Full Stack Mobile Developer',
     year: '2026',
     images: [finny2],
-    liveUrl: 'https://yonatanhershko.github.io/KaspiloSite/',
+    liveUrl: 'https://kaspilo.com/',
     liveUrlLabel: 'Web',
     appStoreUrl: 'https://apps.apple.com/us/app/kaspilo-budget-expenses/id6837977498',
     playStoreUrl: 'https://play.google.com/store/apps/details?id=com.kaspilo.app',
